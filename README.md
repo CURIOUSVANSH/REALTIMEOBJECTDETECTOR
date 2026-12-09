@@ -1,5 +1,13 @@
 # 👁️ Real-Time Object Detection
 
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-00A98F?style=for-the-badge)
+![GitHub](https://img.shields.io/badge/Open_Source-181717?style=for-the-badge&logo=github&logoColor=white)
+
+
 ### Bringing Machine Learning and Computer Vision into the Real World.
 
 An experimental computer vision project that uses **YOLO (You Only Look Once)** and Machine Learning techniques to detect, identify, and classify objects from visual input in real time.
